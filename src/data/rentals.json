@@ -1,0 +1,14 @@
+[
+  {
+    "id": "rental-1",
+    "userId": "user-1",
+    "roomId": "room-2",
+    "startDate": "2025-01-01",
+    "endDate": "2025-12-31",
+    "duration": "12 bulan",
+    "totalPrice": 9000000,
+    "status": "active",
+    "paymentProof": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/sample",
+    "createdAt": "2024-12-15T00:00:00Z"
+  }
+]

@@ -1,0 +1,35 @@
+[
+  {
+    "id": "room-1",
+    "number": "A101",
+    "price": 800000,
+    "size": "3x4 meter",
+    "floor": 1,
+    "status": "available",
+    "facilities": ["AC", "WiFi", "Lemari", "Meja Kursi", "Kamar Mandi Dalam"],
+    "photo": "https://images.pexels.com/photos/271618/pexels-photo-271618.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "Kamar nyaman dengan fasilitas lengkap, lokasi strategis dekat kampus dan pusat kota."
+  },
+  {
+    "id": "room-2",
+    "number": "A102",
+    "price": 750000,
+    "size": "3x3 meter",
+    "floor": 1,
+    "status": "occupied",
+    "facilities": ["AC", "WiFi", "Lemari", "Meja Kursi", "Kamar Mandi Luar"],
+    "photo": "https://images.pexels.com/photos/1454806/pexels-photo-1454806.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "Kamar cozy dengan view taman, dilengkapi AC dan WiFi gratis 24 jam."
+  },
+  {
+    "id": "room-3", 
+    "number": "B201",
+    "price": 900000,
+    "size": "4x4 meter",
+    "floor": 2,
+    "status": "available",
+    "facilities": ["AC", "WiFi", "Lemari", "Meja Kursi", "Kamar Mandi Dalam", "Balkon"],
+    "photo": "https://images.pexels.com/photos/1457842/pexels-photo-1457842.jpeg?auto=compress&cs=tinysrgb&w=400",
+    "description": "Kamar premium dengan balkon, pemandangan kota yang menawan."
+  }
+]

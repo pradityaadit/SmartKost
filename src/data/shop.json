@@ -1,0 +1,38 @@
+[
+  {
+    "id": "food-1",
+    "name": "Nasi Gudeg",
+    "price": 15000,
+    "stock": 50,
+    "description": "Gudeg khas Yogyakarta dengan ayam dan telur",
+    "photo": "https://images.pexels.com/photos/1639562/pexels-photo-1639562.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "category": "makanan"
+  },
+  {
+    "id": "food-2",
+    "name": "Mie Ayam",
+    "price": 12000,
+    "stock": 40,
+    "description": "Mie ayam dengan pangsit dan bakso",
+    "photo": "https://images.pexels.com/photos/1640774/pexels-photo-1640774.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "category": "makanan"
+  },
+  {
+    "id": "drink-1",
+    "name": "Es Teh Manis",
+    "price": 5000,
+    "stock": 100,
+    "description": "Minuman segar es teh manis",
+    "photo": "https://images.pexels.com/photos/1484516/pexels-photo-1484516.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "category": "minuman"
+  },
+  {
+    "id": "drink-2",
+    "name": "Kopi Hitam",
+    "price": 8000,
+    "stock": 75,
+    "description": "Kopi hitam original tanpa gula",
+    "photo": "https://images.pexels.com/photos/302899/pexels-photo-302899.jpeg?auto=compress&cs=tinysrgb&w=300",
+    "category": "minuman"
+  }
+]
